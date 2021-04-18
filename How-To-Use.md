@@ -1,6 +1,3 @@
-
-## How to use
-
 We don't make a new page for every single link. Instead we use URL parameters that you can fill in when saving your shortcut.
 
 ```https
